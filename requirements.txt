@@ -1,0 +1,7 @@
+google-generativeai
+psycopg2
+python-dotenv
+requests
+trafilatura
+lxml
+beautifulsoup4
